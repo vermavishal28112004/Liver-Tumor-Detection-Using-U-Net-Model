@@ -21,3 +21,6 @@ This project focuses on medical image segmentation to accurately identify and lo
 2. Open the uploaded Jupyter Notebook (`.ipynb`) in **Kaggle**, **Google Colab**, or a local **Jupyter** environment.
 3. Ensure the required libraries (`tensorflow`, `fastai`, `nibabel`, `opencv-python`, `scikit-learn`, `matplotlib`, `tqdm`) are installed.
 4. Run the cells sequentially to load dependencies, preprocess the scans, and train/evaluate the U-Net model.
+
+## License
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
