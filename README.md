@@ -2,6 +2,8 @@
 
 Automated liver tumor detection and segmentation from medical scans using a U-Net deep learning model. Implements data preprocessing with NiBabel and OpenCV, and model training pipelines using TensorFlow/Keras, fastai, and scikit-learn.
 
+[![Open In Kaggle]([https://kaggle.com/static/images/open-in-kaggle.svg)](YOUR_COPIED_KAGGLE_URL](https://www.kaggle.com/code/vvup132004/liver-tumor-detection-using-u-net-model/edit/run/384004533))
+
 ## Overview
 This project focuses on medical image segmentation to accurately identify and localize liver tumors using a U-Net architecture. Originally developed in a Kaggle notebook, the pipeline covers everything from loading NIfTI medical imaging data to training and evaluating the deep learning model.
 
